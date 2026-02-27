@@ -1,0 +1,340 @@
+* {
+    margin:0 auto;
+    padding:0;
+    color:#333;
+}
+
+ul>li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+header{
+    width:1200px;
+    height:100px;
+    position: relative;
+    z-index:1;
+}
+
+.logo{
+    width:200px;
+    height:40px;
+    background-color:blue;
+    position: absolute;
+    top:50%;
+    transform:translate(0, -50%);
+}
+
+section{
+    width:1200px;
+    height:500px;
+    position: relative;
+}
+
+footer{
+    width:1200px;
+    height:100px;
+    position: relative;
+}
+
+.main{
+    width:800px;
+    position: absolute;
+    right:10px;
+    top:40px;
+    z-index: 1;
+}
+
+.main>li{
+    width:180px;
+    float: left;
+}
+
+.main>li>a{
+    width:100%;
+    height:50px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    background-color: white;
+}
+
+.main>li:hover>a{
+    background-color: rgb(255, 213, 0);
+    color:white;
+}
+
+.sub{
+    display:none;
+}
+
+.sub>li{
+    width:180px;
+}
+
+.sub>li>a{
+    width:100%;
+    height:50px;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    background-color:white;
+}
+
+.sub>li:hover>a{
+    background-color: rgb(255, 213, 0);
+    color:white;
+}
+
+.imgs {
+    width:1200px;
+    height:300px;
+    position: relative;
+    
+}
+
+.imgs>img{
+    width:100%;
+    position:absolute;
+    left : 0;
+}
+
+.contents{
+    width:400px;
+    height:200px;
+    float:left;
+    position: relative;
+}
+
+.tab>li{
+    width:100px;
+    float: left;
+}
+
+.tab>li>a{
+    width:100%;
+    height:50px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.on-click{
+    background-color:#333;
+    color:white;
+}
+#notice{
+    clear:both;
+}
+
+#notice>ol{
+    margin-top:10px;
+    margin-left:30px;
+}
+
+.contents>div{
+    clear:both;
+    position: absolute;
+    width:100%;
+    height:150px;
+    top:50px;
+}
+
+#gallery{
+    display: none;
+}
+
+#gallery>ul{
+    position: absolute;
+    width:350px;
+    height:70px;
+    left:50%;
+    top:50%;
+    transform:translate(-50%, -50%);
+}
+#gallery>ul>li{
+    width:100px;
+    height:60px;
+    overflow: hidden;
+    float:left;
+    padding:5px;
+}
+
+#gallery>ul>li:hover>img{
+    opacity:80%;
+}
+
+.contents>img{
+    position: absolute;
+    opacity: 50%;
+    
+}
+
+.contents>span{
+    width:300px;
+    position: absolute;
+    z-index:1;
+    left:50%;
+    top:50%;
+    transform: translate(-50%, -50%);
+    font-size:18pt;
+    color:purple;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* 
+.tab>li{
+    width:100px;
+    float:left;
+}
+
+.tab>li>a{
+    width:100%;
+    height:50px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}
+
+#notice{
+    clear:both;
+    width:100%;
+    height:200px;
+    padding-left:50px;
+    line-height: 180%;
+}
+ol>li{
+    list-style-type:decimal;
+}
+#notice>ol>li:hover>a{
+    text-decoration: underline;
+}
+#gallery{
+    display:none;
+    clear:both;
+    width:100%;
+    height:120px;
+}
+#gallery img{
+    width:120px ;
+    margin-left:10px;
+    
+}
+
+#gallery li{
+    float:left;
+    margin-top:30px;
+}
+
+#gallery>ul{
+    width:100%;
+}
+.on-click{
+    color:white;
+    background-color: #333;
+}
+
+.contents>img{
+    width:100%;
+}
+
+.contents>span{
+    position: absolute;
+    font-weight: bold;
+} */
+
+#layer-wrap{
+    position:absolute;
+    width:100%;
+    height:100%;
+    z-index:3;
+    background:rgba(0,0,0,0.5);
+    display:none;
+}
+#layer-wrap.active{
+    display:block;
+}
+#layer-popup{
+    width:400px;
+    height:300px;
+    border:solid 5px black;
+    background-color: white;
+    position: absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%, -50%);
+    font-size:20pt;
+    font-weight:bold;
+    text-align: center;
+    padding-top:50px;
+}
+
+
+/* #layer-wrap{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    position: absolute;
+    left:0;
+    top:0;
+    z-index: 3;
+    display: none;
+}
+#layer-wrap.active{
+    display:block;
+} */
+
+/* 
+#layer-popup{
+    padding:20px;
+    width:400px;
+    background-color: white;
+    border:solid 5px black;
+    position: absolute;
+    left:50%;
+    top:50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+
+    font-weight: bold;
+    font-size:20pt;
+} */
+
+footer>div{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100px;
+}
+
+.copyright, .sns{
+    position: relative;
+    left:200px;
+}
+.copyright{
+    width:800px;
+    
+    text-align: center;
+    font-size: 10pt;
+}
+.sns{
+    width:200px;
+}
+.sns>ul>li{
+    float: left;
+    margin-left:10px;
+}
+.sns>ul>li>a{
+    width:40px;
+}
+
+.sns>ul>li>a>img{
+    width:40px;
+}
